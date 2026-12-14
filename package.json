@@ -1,0 +1,27 @@
+{
+  "name": "sapphire-drift-theme",
+  "displayName": "Sapphire Drift",
+  "description": "A deep blue VS Code theme with crisp cyan and warm syntax accents.",
+  "version": "1.0.0",
+  "publisher": "your-publisher-id",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akshdev24/sapphire-drift.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": ["theme", "dark theme", "blue", "cyan"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Sapphire Drift",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sapphire-drift-color-theme.json"
+      }
+    ]
+  }
+}
